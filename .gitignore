@@ -1,0 +1,23 @@
+# Composer
+/vendor/
+composer.lock
+
+# Environment / secrets
+.env
+.env.*
+config.php
+
+# PHP runtime
+*.log
+*.cache
+*.bak
+*.tmp
+
+# PHPUnit
+.phpunit.result.cache
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
